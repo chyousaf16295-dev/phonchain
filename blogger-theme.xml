@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<b:blog xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+  <b:skin><![CDATA[
+    body {font-family: Arial, sans-serif; background:#f8fafc; margin:0; color:#1e293b;}
+    header {background:#2563eb; color:#fff; padding:20px;}
+    header h1 {margin:0; font-size:28px;}
+    nav ul {list-style:none; margin:10px 0 0; padding:0; display:flex; gap:15px;}
+    nav ul li {display:inline;}
+    nav ul li a {color:#fff; text-decoration:none;}
+    .container {max-width:1100px; margin:0 auto; padding:20px;}
+    .content {display:grid; grid-template-columns:2fr 1fr; gap:20px;}
+    .post-card {background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); margin-bottom:20px; overflow:hidden;}
+    .post-card img {width:100%; height:200px; object-fit:cover;}
+    .post-card h2 {margin:10px; font-size:20px;}
+    .post-card p {margin:10px; color:#475569;}
+    .sidebar .widget {background:#fff; padding:15px; border-radius:8px; margin-bottom:20px; box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    .ad-slot {background:#f1f5f9; border:2px dashed #94a3b8; text-align:center; padding:20px; border-radius:8px; margin:10px 0;}
+    footer {background:#fff; padding:20px; border-top:1px solid #e2e8f0; text-align:center; color:#64748b;}
+  ]]></b:skin>
+
+  <b:template-skin>
+    <b:defaultwidget id='Header1' locked='true' title='YourSite Header' type='Header'/>
+  </b:template-skin>
+
+  <b:section id='main' class='container'>
+    <header>
+      <h1>YourSite</h1>
+      <nav>
+        <ul>
+          <li><a href='#'>Home</a></li>
+          <li><a href='#'>Guides</a></li>
+          <li><a href='#'>Reviews</a></li>
+          <li><a href='#'>Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class='content'>
+      <div class='posts'>
+        <b:section id='Blog1' class='blog-posts' showaddelement='yes'>
+          <b:widget id='Blog1' type='Blog' title='Posts' visible='true'/>
+        </b:section>
+
+        <div class='ad-slot'><!-- Paste Adsterra/AdSense code here --> Top Ad Slot</div>
+        <div class='ad-slot'><!-- Paste Adsterra/AdSense code here --> Mid-page Ad Slot</div>
+      </div>
+
+      <aside class='sidebar'>
+        <div class='widget'>
+          <h3>Search</h3>
+          <b:widget id='Search1' type='Search' title='Search Box' visible='true'/>
+        </div>
+
+        <div class='widget'>
+          <h3>Subscribe</h3>
+          <p>Get weekly updates.</p>
+          <input type='text' placeholder='Email address' style='width:100%;padding:8px;margin-bottom:8px;border:1px solid #e2e8f0;border-radius:6px;'/>
+          <button style='width:100%;padding:10px;background:#2563eb;color:#fff;border:none;border-radius:6px;'>Subscribe</button>
+        </div>
+
+        <div class='widget'>
+          <div class='ad-slot'><!-- Paste Ad code here --> Sidebar Ad Slot</div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© <data:blog.title/> - All rights reserved.</p>
+    </footer>
+  </b:section>
+</b:blog>
